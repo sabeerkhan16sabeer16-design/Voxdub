@@ -1,0 +1,6 @@
+{
+  "name": "VoxDub AI",
+  "description": "AI Video Translator & Voice Dubbing in 50+ languages with auto subtitles and lip-sync.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
